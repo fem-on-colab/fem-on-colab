@@ -99,7 +99,7 @@ PYTHONUSERBASE=$INSTALL_PREFIX python3 -m pip install --user poetry-dynamic-vers
 git clone https://github.com/ngsxfem/ngsxfem.git /tmp/ngsxfem-src
 cd /tmp/ngsxfem-src
 if [[ "$RELEASE_TYPE" == "release" ]]; then
-    git checkout v2.1.2608
+    git checkout v2.2.2608
 else
     git checkout master
 fi
